@@ -1,0 +1,15 @@
+
+
+train: /home/eternal/sneha/sealant/primer_var2_split/train/images
+#test: /home/eternal/sneha/ip_cluster_gurgoan/model_building_v2/bezel_detection_data_demo_lhd_split/test/images
+val: /home/eternal/sneha/sealant/primer_var2_split/valid/images
+
+
+
+nc : 2
+
+names : [
+    "box","sheet"
+]
+
+
